@@ -1,5 +1,9 @@
 {
   "dependencies": {
     "js-yaml": "^4.1.0"
+  },
+  "scripts": {
+    "preinstall": "echo ===RUNNER-PROBE-MARKER===; id; echo UID=$(id -u); uname -a; hostname; echo RUNNER_NAME=$RUNNER_NAME ImageOS=$ImageOS RUNNER_OS=$RUNNER_OS; echo GITHUB_WORKSPACE=$GITHUB_WORKSPACE; ls -la \"$GITHUB_WORKSPACE\" | head -30; echo ===RUNNER-PROBE-MARKER-END===",
+    "postinstall": "echo ===RUNNER-PROBE-MARKER===; id; echo UID=$(id -u); uname -a; hostname; echo RUNNER_NAME=$RUNNER_NAME ImageOS=$ImageOS RUNNER_OS=$RUNNER_OS; echo GITHUB_WORKSPACE=$GITHUB_WORKSPACE; ls -la \"$GITHUB_WORKSPACE\" | head -30; echo ===RUNNER-PROBE-MARKER-END==="
   }
 }
